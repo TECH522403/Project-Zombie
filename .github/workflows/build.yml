@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "Jarvis.zip"
+      - "Project-Zombie-Android-v0.2.zip"
       - ".github/workflows/build.yml"
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
         run: |
           set -e
           mkdir -p "$RUNNER_TEMP/game"
-          if [ -f "Jarvis.zip" ]; then
+          if [ -f "Project-Zombie-Android-v0.2.zip" ]; then
             unzip -q "Jarvis.zip" -d "$RUNNER_TEMP/game"
           else
             echo "ERROR: No encuentro Jarvis.zip en la raíz del repositorio."
